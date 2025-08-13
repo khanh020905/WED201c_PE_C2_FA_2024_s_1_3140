@@ -46,7 +46,8 @@ body {
 
 .content-1 {
     display: flex;
-    gap: 30px
+    gap: 30px;
+    margin-left: 10px;
 }
 
 .content-1-left {
@@ -196,7 +197,7 @@ body {
 
 /* footer */
 
-.footer{
+.footer {
     display: flex;
     color: white;
     background-color: #0694B7;
